@@ -1,0 +1,9 @@
+# Use absolute paths or paths relative to this YAML file
+train: dataset/train/images
+val: dataset/val/images
+test: dataset/test/images
+
+nc: 2  # number of classes
+names:
+  0: crack
+  1: non cracked

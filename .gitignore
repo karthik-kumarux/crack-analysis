@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+crackenv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Ultralytics folder (exclude to avoid GitHub issues)
+ultralytics/
+
+# PyTorch/YOLO pretrained weights (can be downloaded)
+*.pt
+
+# But keep our trained models
+!models/crack_detector_v8m4/weights/best.pt
+!models/crack_detector_v8m4/weights/last.pt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Old training outputs (if any)
+runs/
+training_results/
+exp*/
+weights/
+
+# Exclude temporary model training folders except our main model
+models/crack_detector_v8/
+models/*/
+!models/crack_detector_v8m4/
+
+# Temporary visualization folders
+visualized_labels/
+
+# Data
+dataset/
+data/images/
+
+# Logs
+*.log
